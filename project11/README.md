@@ -9,12 +9,12 @@ Some pseudocode here
 ```
 
 # Successes
-Description of the team's learning points
 
 # Struggles
-Description of the stumbling blocks the team experienced
+* **Conceptualization**: The project was difficult in comprehension. The given toy dataset was merely small and is in comparison to a larger dataset. Handling a complex algorithm with many components was difficult to determine each step and each methods within.
+* **Overcrowding of Code**: The idea of using a Jupyter Notebook for a complex algorithm like this is beneficial so we can test efficiently and as we go. However; with the various amount of testing, it makes the Notebook a longer length and can be overwhelming to read as a reviewer. If the functionality works, it would be ideal to create a separate testing file. 
 
-# Personal Reflections
+# Personal Reflection
 ## Group Leader
 Group leader's reflection on the project
 
